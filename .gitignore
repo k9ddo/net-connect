@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.env
+rehydration.json
+config.json
+.DS_Store
