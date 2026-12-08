@@ -171,7 +171,7 @@ def main_menu():
 
 
 def cli():
-    parser = argparse.ArgumentParser(description="netpulse — LinkedIn My Network CLI with auto-setup")
+    parser = argparse.ArgumentParser(description="net-connect — LinkedIn My Network CLI with auto-setup")
     parser.add_argument("--setup", action="store_true", help="Run 1-step cookie/cURL setup")
     parser.add_argument("--dry-run", action="store_true", help="Preview matching profiles without sending")
     parser.add_argument("--limit", type=int, help="Override max requests")

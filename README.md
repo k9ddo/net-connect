@@ -1,6 +1,6 @@
-# linkedin-auto-connect (netpulse)
+# net-connect (net-connect)
 
-![netpulse terminal preview](./assets/preview.png)
+![net-connect terminal preview](./assets/preview.png)
 
 Clean, interactive Python CLI for **LinkedIn My Network auto-connect** with 1-step cookie/cURL auto-setup, dry-run preview, keyword filtering, and jittered pacing.
 
@@ -16,8 +16,8 @@ Inspired by [ConnecTinder](https://github.com/ronaksingh27/ConnecTinder), rebuil
 ## Quickstart
 
 ```bash
-git clone https://github.com/k9ddo/linkedin-auto-connect.git
-cd linkedin-auto-connect
+git clone https://github.com/k9ddo/net-connect.git
+cd net-connect
 pip install -r requirements.txt
 python main.py
 ```
