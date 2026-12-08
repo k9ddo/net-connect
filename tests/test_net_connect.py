@@ -3,7 +3,7 @@ from src.linkedin import build_connection_payload, extract_balanced_payloads, fi
 from src.setup_env import parse_cookie_input
 
 
-class NetpulseTests(unittest.TestCase):
+class NetConnectTests(unittest.TestCase):
     def test_parse_cookie_input_from_curl(self):
         curl = "curl 'https://www.linkedin.com/mynetwork/' -H 'cookie: JSESSIONID=\"ajax:123\"; li_at=abc_token; timezone=Asia/Karachi'"
         parsed = parse_cookie_input(curl)

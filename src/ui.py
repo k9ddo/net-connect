@@ -41,7 +41,7 @@ class Colors:
 
 
 class UI:
-    LOG_LABEL = "NETPULSE"
+    LOG_LABEL = "NETCONNECT"
 
     @staticmethod
     def clear_screen():
